@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10080a">
+<title>Hopa ♥ Asmaa My Soul | حكايتنا</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--gold:#f1c88d;--rose:#e78c91;--cream:#fff2e9;--muted:#d4bdb6;--line:#d99b6755;--panel:#160d10e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{margin:0;background:#10080a;color:var(--cream);font-family:Cairo,Arial,sans-serif;overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-4;filter:brightness(.28) saturate(.8)}
+body:before{content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;background:linear-gradient(180deg,#09060999,#10080a88 35%,#10080af5),radial-gradient(ellipse at 50% 20%,#743a3344,transparent 60%)}
+#stars{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.star{position:absolute;width:2px;height:2px;background:#fff4d9;border-radius:50%;opacity:.45;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{to{opacity:.08;transform:scale(.4)}}@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}@keyframes glow{50%{text-shadow:0 0 32px #ffb879aa}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes pulse{50%{box-shadow:0 0 0 13px #efb06b00,0 0 38px #efb06b55}}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.08}}
+.hidden{display:none!important}.screen{min-height:100svh;display:grid;place-items:center;padding:24px;text-align:center}
+.glass,.panel{width:min(820px,100%);padding:clamp(24px,5.5vw,54px);border:1px solid var(--line);border-radius:28px;background:var(--panel);backdrop-filter:blur(12px);box-shadow:0 25px 90px #000a}
+.glass{width:min(640px,100%);animation:rise 1s both}
+.eyebrow{font-size:.72rem;letter-spacing:3px;color:var(--gold)}.ornament{font-size:2rem;color:var(--gold);margin:17px;animation:float 4s infinite}
+h1,h2,h3{font-family:"Playfair Display",Cairo,serif;font-weight:600}
+h1{font-size:clamp(2.7rem,10vw,5.5rem);line-height:1.2;margin:16px 0;animation:glow 4s infinite}
+h2{font-size:clamp(1.9rem,7vw,3.2rem);color:var(--gold);margin:8px 0 18px}
+h3{font-size:1.25rem;color:var(--gold)}
+p{line-height:2.15;color:#f3e5df;font-size:1rem}.muted{font-size:.82rem;color:var(--muted)}
+button{font:inherit;cursor:pointer;color:#fff;border:1px solid #e9b77e99;background:linear-gradient(135deg,#a85e56,#5e303b);padding:12px 23px;border-radius:999px;box-shadow:0 9px 28px #0008;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 13px 34px #e78c9144}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+input{font:inherit;color:#fff;background:#ffffff10;border:1px solid #ffffff55;border-radius:14px;padding:14px;width:min(260px,85%);text-align:center;font-size:1.3rem;letter-spacing:10px}
+.error{color:#ff9da5;min-height:24px;font-size:.85rem}
+nav{position:sticky;top:0;z-index:6;display:flex;justify-content:center;gap:clamp(10px,3vw,25px);flex-wrap:wrap;padding:12px 8px;background:#10080ae8;backdrop-filter:blur(13px);border-bottom:1px solid #ffffff18}
+nav a{color:#f4dfd4;text-decoration:none;font-size:.8rem;white-space:nowrap}nav a:hover{color:var(--gold)}
+#main{animation:rise .8s both}
+section{min-height:72svh;padding:76px 18px;display:flex;align-items:center;justify-content:center;text-align:center}
+.panel{width:min(900px,100%);background:linear-gradient(145deg,#211116e8,#100a0eee)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
+.date{color:var(--gold);letter-spacing:3px;font-size:.82rem}.divider{width:80px;height:1px;margin:24px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.letter{text-align:right;white-space:pre-line;line-height:2.35}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px;margin-top:25px}
+.surprise-card{padding:20px 12px;border:1px solid var(--line);border-radius:19px;background:#ffffff08;min-height:135px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.surprise-card .emoji{font-size:2rem}.surprise-card button{padding:8px 14px;font-size:.8rem}
+.reveal-text{min-height:42px;color:var(--gold);margin-top:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px;margin-top:26px}
+.photo{background:#ead7bd;padding:10px 10px 17px;transform:rotate(-1deg);box-shadow:0 12px 28px #0009;color:#35231c}
+.photo:nth-child(2){transform:rotate(1.5deg)}.photo:nth-child(3){transform:rotate(-1.5deg)}
+.photo img{display:block;width:100%;height:230px;object-fit:cover;filter:saturate(.9)}.photo figcaption{font-family:Cairo,sans-serif;font-size:.82rem;padding-top:9px;color:#3c2922}
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}
+.time{min-width:72px;padding:13px 8px;border:1px solid var(--line);border-radius:15px;background:#ffffff0b}.time strong{display:block;color:var(--gold);font-size:1.6rem}.time span{font-size:.72rem;color:var(--muted)}
+.envelopes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.env{border:1px solid var(--line);border-radius:18px;background:#ffffff09;padding:18px 8px}.env .emoji{font-size:2.2rem;display:block}
+.cake{font-size:5rem;animation:float 3s infinite;filter:drop-shadow(0 0 20px #e9b77e66)}
+#voiceStatus{min-height:24px;color:var(--gold);font-size:.82rem}
+#soundToggle{position:fixed;bottom:16px;left:16px;z-index:7;width:46px;height:46px;padding:0;border-radius:50%;background:#211316e8}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}.piece{position:absolute;top:-20px;width:8px;height:14px;animation:fall 3.8s linear forwards}
+footer{text-align:center;padding:35px 12px;color:#c7aaa2;font-size:.82rem}
+@media(max-width:500px){nav{gap:9px}nav a{font-size:.72rem}.photo img{height:210px}.envelopes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<video id="bg" autoplay muted loop playsinline preload="auto"><source src="assets/background.mp4" type="video/mp4"></video>
+<div id="stars"></div>
+
+<div id="intro" class="screen"><div class="glass">
+ <div class="eyebrow">A PRIVATE WORLD • MADE WITH LOVE</div><div class="ornament">✦ ♡ ✦</div>
+ <p class="muted">قبل ما تدخلي عالمنا الصغير...</p>
+ <h1>من هوبا<br>إلى أسماء</h1>
+ <p>في ناس وجودها بيغيّر شكل الأيام من غير ما تحس. وإنتِ يا أسماء بقيتي حكاية جميلة في حياتي، وتفصيلة نفسي أفضل أفتكرها.</p>
+ <p>عملتلك المفاجأة دي عشان يومك يبقى مختلف، وعشان كل ما تفتحيها تفتكري إن فيه حد فرحان إنك موجودة.</p>
+ <div class="divider"></div><p class="muted">جاهزة تفتحي عالم Hopa & Asmaa؟ ❤️</p>
+ <button id="goPin">ابدئي الحكاية ♡</button>
+</div></div>
+
+<div id="pinScreen" class="screen hidden"><div class="glass">
+ <div class="eyebrow">ONLY FOR ASMAA MY SOUL</div><div class="ornament">🔐</div><h2>الرقم السري</h2>
+ <p>أربع أرقام صغيرة، وبعدها كل المفاجآت مستنياكي.</p>
+ <input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="الرقم السري">
+ <p class="error" id="error"></p><button id="enter">افتحي عالمنا ❤️</button>
+</div></div>
+
+<main id="main" class="hidden">
+<nav><a href="#home">البداية</a><a href="#surprises">مفاجآت</a><a href="#letter">رسالة</a><a href="#gallery">صور</a><a href="#newyear">السنة الجديدة</a><a href="#final">النهاية</a></nav>
+<section id="home"><div class="panel">
+ <div class="date">26 • 12 • 2026</div><div class="ornament">✧</div><div class="eyebrow">HOPA ♥ ASMAA MY SOUL</div>
+ <h1>كل سنة وإنتِ طيبة<br>يا smouka</h1>
+ <p>النهارده مش مجرد عيد ميلاد؛ ده يوم بنحتفل فيه بوجودك، وبكل حاجة حلوة بتضيفيها لحياتي. أتمنى السنة دي تكون بداية لأيام تضحكي فيها من قلبك وتحققي فيها كل اللي نفسك فيه.</p>
+ <div class="divider"></div><button onclick="document.querySelector('#surprises').scrollIntoView({behavior:'smooth'})">استعدي للمفاجآت ↓</button>
+</div></section>
+
+<section id="surprises"><div class="panel reveal">
+ <div class="eyebrow">UNLOCK YOUR LITTLE SURPRISES</div><h2>المفاجآت لسه بتبدأ ✨</h2>
+ <p>كل زرار وراه كلمة معمولة ليكي. افتحيهم واحد واحد، ومتستعجليش النهاية!</p>
+ <div class="grid">
+  <div class="surprise-card"><span class="emoji">💌</span><b>رسالة سرية</b><button onclick="reveal('s1','في وسط زحمة الدنيا، وجودك من الحاجات اللي بتخلّي اليوم أحنّ وأخف. ❤️')">افتحي الرسالة</button></div>
+  <div class="surprise-card"><span class="emoji">🌹</span><b>وردة ليكي</b><button onclick="reveal('s2','لو كل وردة بتقول كلمة، كنت هديتلك بستان كامل عشان أقولك إنتِ غالية قد إيه.')">خدي وردتك</button></div>
+  <div class="surprise-card"><span class="emoji">⭐</span><b>أمنية ليكي</b><button onclick="reveal('s3','أتمنى قلبك يفضل مطمّن، وخطواتك تقرّبك من أحلامك، والفرحة تلاقي طريقها ليكي كل يوم.')">شوفي أمنيتك</button></div>
+  <div class="surprise-card"><span class="emoji">🗝️</span><b>سر صغير</b><button onclick="reveal('s4','السر إن أحلى حاجة في الهدية دي مش الموقع... أحلى حاجة إنها معمولة عشانك إنتِ.')">اكتشفي السر</button></div>
+  <div class="surprise-card"><span class="emoji">💗</span><b>اختاري قلب</b><button onclick="reveal('s5','اختيارك وصلني: ليكي مكانة خاصة عند هوبا، ومفيش زرار يقدر يوصفها كلها.')">اخترتلك قلب</button></div>
+  <div class="surprise-card"><span class="emoji">🎁</span><b>مفاجأة أخيرة</b><button onclick="document.querySelector('#final').scrollIntoView({behavior:'smooth'})">روحي للنهاية</button></div>
+ </div>
+ <div id="s1" class="reveal-text"></div><div id="s2" class="reveal-text"></div><div id="s3" class="reveal-text"></div><div id="s4" class="reveal-text"></div><div id="s5" class="reveal-text"></div>
+</div></section>
+
+<section id="letter"><div class="panel reveal">
+ <div class="eyebrow">WORDS FROM HOPA'S HEART</div><h2>رسالة مخصوص ليكي</h2>
+ <p class="letter">يا أسماء، يا smouka، يا My Soul ❤️
+
+كل سنة وإنتِ طيبة، وكل سنة وضحكتك منوّرة أيامك. يمكن مش دايمًا بعرف أرتّب الكلام أو أقول كل اللي جوايا، بس حبيت في يومك أعملك حاجة تفضل ذكرى حلوة.
+
+أنا مبسوط إنك بقيتي جزء من حياتي، وإن بينا تفاصيل صغيرة يمكن تبان عادية، لكنها عندي غالية. وجودك بيخلّي للحاجات طعم مختلف، وبيفكرني إن أجمل اللحظات ساعات بتكون أبسطها.
+
+في عيد ميلادك، بتمنالك قلب مرتاح، وأيام خفيفة، ونجاح يفرّحك، وأحلام تشوفيها بتتحقق قدام عينيكي. يا رب تفضلي دايمًا قوية ومبسوطة، وما تشوفيش غير الخير.
+
+نفسي أكون الشخص اللي تقدري تضحكي معاه وتحكيله وتحسي معاه إنك على طبيعتك. مش هقول إن كل الأيام هتبقى مثالية، لكن أتمنى نعرف نعدّي الصعب سوا ونحافظ على الحلو اللي بينا.
+
+بحب إنك أول حب ليا هيدخل معايا السنة الجديدة، وبحس إن دي بداية ذكرى نفسي تفضل تكبر وتتحلى مع الوقت.
+
+كل سنة وإنتِ حبيبتي، وكل سنة وإنتِ أقرب للي بتحلمي بيه.
+من هوبا ليكي... بحبك يا أسماء. ❤️</p>
+ <div class="divider"></div><button id="voice">🔊 اسمعي الرسالة بصوت</button><div id="voiceStatus"></div>
+ <p class="muted">الصوت بيستخدم ميزة القراءة في المتصفح، والصوت المتاح بيختلف من جهاز للتاني.</p>
+</div></section>
+
+<section id="gallery"><div class="panel reveal">
+ <div class="eyebrow">LITTLE LOVE MOMENTS</div><h2>صور وكلام من القلب 📸</h2>
+ <p>جمعتلك الصور اللي اخترتيها، وكل صورة معاها معنى حلو. ولسه هنضيف ذكرياتنا وصورنا لما تبعتيهم.</p>
+ <div class="gallery">
+  <figure class="photo"><img src="assets/memory-1.jpg" alt="قلوب مرسومة بالورد والشموع"><figcaption>تفاصيل صغيرة... ومعنى كبير ❤️</figcaption></figure>
+  <figure class="photo"><img src="assets/memory-2.webp" alt="صورة رومانسية لشخصين متعانقين"><figcaption>وجودك أمان وونس</figcaption></figure>
+  <figure class="photo"><img src="assets/memory-3.webp" alt="رسم رومانسي لشخصين متعانقين"><figcaption>رفيقة القلب والحكاية</figcaption></figure>
+ </div>
+ 
+</div></section>
+
+<section id="newyear"><div class="panel reveal">
+ <div class="eyebrow">A NEW YEAR • A NEW CHAPTER</div><h2>أول حب داخل معايا السنة الجديدة ❤️</h2>
+ <p>وأنا بودّع سنة وبستقبل سنة جديدة، نفسي تكوني من أجمل تفاصيلها. نفسي نضحك أكتر، ونفهم بعض أكتر، ونعمل ذكريات نرجعلها بعدين ونبتسم.
+
+مش هقولك إن كل يوم هيكون مثالي، لكن أتمنى نفضل صادقين مع بعض، ونختار إننا نكمّل ونحافظ على كل حاجة حلوة بتجمعنا.
+
+يا رب السنة الجديدة تكون بداية خير لينا، وتكون أيامك فيها أحنّ وأجمل مما تتمني.</p>
+ <div class="divider"></div><div class="countdown"><div class="time"><strong id="days">00</strong><span>يوم</span></div><div class="time"><strong id="hours">00</strong><span>ساعة</span></div><div class="time"><strong id="minutes">00</strong><span>دقيقة</span></div><div class="time"><strong id="seconds">00</strong><span>ثانية</span></div></div>
+ <p class="muted">العد التنازلي لبداية 2027 — سنة جديدة وذكريات جديدة.</p>
+</div></section>
+
+<section id="final"><div class="panel reveal">
+ <div class="eyebrow">THE LAST SURPRISE</div><div class="cake">🎂</div><h2>اتمني أمنية يا smouka</h2>
+ <p>غمّضي عينيكي لحظة، خدي نفس، واتمني أمنية من قلبك. ولما تكوني جاهزة، اطفي الشموع.</p>
+ <button id="blow">اطفي الشموع ✨</button>
+ <p id="finalMessage" class="letter"></p>
+ <div class="divider"></div><h3>Hopa ♥ Asmaa My Soul</h3>
+ <p>دي مش نهاية الحكاية... دي مجرد بداية فصل جديد.</p>
+</div></section>
+<footer>صُنعت بحب من هوبا إلى أسماء • My Soul ♡<br>26 ديسمبر 2026</footer>
+</main>
+<button id="soundToggle" class="hidden" title="تشغيل أو كتم صوت الفيديو" aria-label="تشغيل أو كتم صوت الفيديو">♫</button><div id="confetti"></div>
+
+<script>
+const PIN='2027',intro=document.getElementById('intro'),pinScreen=document.getElementById('pinScreen'),main=document.getElementById('main'),bg=document.getElementById('bg');
+document.getElementById('goPin').onclick=()=>{intro.classList.add('hidden');pinScreen.classList.remove('hidden');document.getElementById('pin').focus()};
+function unlock(){if(document.getElementById('pin').value===PIN){pinScreen.classList.add('hidden');main.classList.remove('hidden');document.getElementById('soundToggle').classList.remove('hidden');bg.play().catch(()=>{});}else{document.getElementById('error').textContent='الرقم مش صحيح، جرّبي تاني يا smouka ❤️';document.getElementById('pin').value='';}}
+document.getElementById('enter').onclick=unlock;document.getElementById('pin').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+for(let i=0;i<105;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';document.getElementById('stars').appendChild(s)}
+if('IntersectionObserver'in window){const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>ob.observe(x))}else{document.querySelectorAll('.reveal').forEach(x=>x.classList.add('visible'))}
+function reveal(id,msg){document.getElementById(id).textContent=msg}
+function tick(){const t=new Date('2027-01-01T00:00:00+02:00').getTime(),d=Math.max(0,t-Date.now()),v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+const speech='يا أسماء، يا سموكة، يا ماي سول. كل سنة وإنتي طيبة، وكل سنة وضحكتك منورة أيامك. أنا مبسوط إنك بقيتي جزء من حياتي. بتمنالك قلب مرتاح وأيام خفيفة ونجاح يفرحك. نفسي نفضل صادقين مع بعض ونبني ذكريات حلوة. بحب إنك أول حب ليا هيدخل معايا السنة الجديدة. من هوبا ليكي، بحبك يا أسماء.';
+document.getElementById('voice').onclick=()=>{if(!('speechSynthesis'in window)){document.getElementById('voiceStatus').textContent='المتصفح مش بيدعم قراءة النص بصوت.';return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(speech);u.lang='ar-EG';u.rate=.88;u.pitch=1;u.onstart=()=>document.getElementById('voiceStatus').textContent='الرسالة شغالة... ❤️';u.onend=()=>document.getElementById('voiceStatus').textContent='خلصت الرسالة. كل سنة وإنتِ طيبة ❤️';speechSynthesis.speak(u)};
+document.getElementById('blow').onclick=()=>{document.getElementById('finalMessage').textContent='كل سنة وإنتِ طيبة يا smouka. أتمنى أمنيتك تتحقق، وسنتك الجديدة تكون مليانة حاجات تفرّح قلبك. وإنتِ أول حب داخل معايا السنة الجديدة، ونفسي نكتب فيها ذكريات أحلى من كل اللي فات. من هوبا ليكي، بحبك يا أسماء ❤️';const host=document.getElementById('confetti');for(let i=0;i<120;i++){const p=document.createElement('i');p.className='piece';p.style.left=Math.random()*100+'%';p.style.background=['#f1c88d','#e78c91','#fff','#b79acb'][i%4];p.style.animationDelay=Math.random()*.8+'s';host.appendChild(p);setTimeout(()=>p.remove(),4200)}document.getElementById('blow').textContent='أحلى أمنية لأحلى smouka ♡'};
+document.getElementById('soundToggle').onclick=()=>{bg.muted=!bg.muted;document.getElementById('soundToggle').textContent=bg.muted?'♫':'🔊'};
+</script>
+</body></html>
